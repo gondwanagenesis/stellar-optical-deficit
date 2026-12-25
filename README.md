@@ -1,4 +1,4 @@
-# Stellar optical-deficit search
+![Stellar Optical Deficit: Searching 3.3 million stars for starlight that never leaves](.github/banner.svg)
 
 A search for starlight that never leaves its system — the optical *deficit*
 channel for Dyson-type harvesting, as opposed to the mid-infrared *excess*
